@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎓 Shiksha Bot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">🎓 Shiksha Bot — College Assistant</div>
+
+    <div class="college-select">
+      <label for="college">Select College:</label>
+      <select id="college">
+        <option value="Chandigarh University">Chandigarh University</option>
+        <option value="Rayat Bahra University">Rayat Bahra University</option>
+        <option value="Lovely Professional University">Lovely Professional University</option>
+        <option value="MM University Mullana">MM University Mullana</option>
+      </select>
+    </div>
+
+    <div id="chat-box" class="chat-box">
+      <div class="bot-message">Hi 👋! I'm Shiksha Bot. Please select a college and ask me about courses, fees, or admissions.</div>
+    </div>
+
+    <div class="quick-buttons">
+      <button onclick="sendQuick('Courses')">Courses 📚</button>
+      <button onclick="sendQuick('Fees')">Fees 💰</button>
+      <button onclick="sendQuick('Admission')">Admission 📝</button>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type your message..." onkeypress="checkEnter(event)">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

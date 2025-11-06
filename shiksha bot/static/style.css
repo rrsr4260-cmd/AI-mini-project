@@ -1,0 +1,140 @@
+body {
+  background: linear-gradient(135deg, #e3f2fd, #90caf9);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.chat-container {
+  width: 400px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  background: #1976d2;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.college-select {
+  padding: 10px;
+  text-align: center;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.college-select label {
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+.college-select select {
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+}
+
+.chat-box {
+  flex-grow: 1;
+  padding: 15px;
+  overflow-y: auto;
+  max-height: 400px;
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar styling */
+.chat-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chat-box::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #90caf9;
+  border-radius: 10px;
+}
+
+.chat-box::-webkit-scrollbar-thumb:hover {
+  background: #42a5f5;
+}
+
+.user-message, .bot-message {
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.user-message {
+  background: #1976d2;
+  color: white;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.bot-message {
+  background: #f1f1f1;
+  color: #333;
+  align-self: flex-start;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex-grow: 1;
+  border: none;
+  padding: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-input button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.chat-input button:hover {
+  background: #1565c0;
+}
+
+.quick-buttons {
+  display: flex;
+  justify-content: space-around;
+  background: #e3f2fd;
+  padding: 10px;
+}
+
+.quick-buttons button {
+  background: #64b5f6;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.quick-buttons button:hover {
+  background: #42a5f5;
+}
